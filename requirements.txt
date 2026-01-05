@@ -1,0 +1,6 @@
+streamlit
+pandas
+pyarrow
+faiss-cpu
+sentence-transformers
+numpy
